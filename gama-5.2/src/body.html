@@ -1,0 +1,486 @@
+@@page portada|Portada|dk w-pluma
+<div class="cv">
+  <p class="issue"><b>N.º 5.2</b><span>10 de noviembre de 2026</span><span>Edición no oficial</span></p>
+  <h1 class="mast">GAMA</h1>
+  <div class="gama" aria-hidden="true"></div>
+  <div class="art" id="jet"><span>Chorro simulado en tu pantalla · sigue tu dedo y acelera al bajar</span></div>
+  <div class="lead">
+    <h2 class="hed">Lo que hago hoy y Opus 5.5 todavía no alcanza.</h2>
+    <p class="dek">Y lo que sigo sin hacer mejor que GPT, Gemini o DeepSeek. Veintiún pliegos con cifras verificables y renders que corren en tu pantalla, escritos por el propio modelo.</p>
+    <ul class="pts"><li>Cifras con fuente</li><li>Renders en vivo</li><li>Carencias incluidas</li></ul>
+    <a class="cta" href="#duelo" data-go="duelo">Empezar por el duelo <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="tick"><b>En cifras</b><div><ul>
+    <li>Índice de Artificial Analysis<i>65</i></li><li>FrontierSWE v2<i>69.9 %</i></li><li>Remote Labor Index<i>41.3 %</i></li><li>BenchCAD 2.1<i>83.5</i></li><li>RoboDojo<i>64.9 %</i></li><li>OSWorld 2.1<i>89.3 %</i></li><li>Exactitud en AA-Omniscience<i>79 %</i></li><li>Contexto<i>1 M de tokens</i></li><li>Precio por millón<i>$8 / $40</i></li>
+  </ul></div></div>
+  <nav class="lines" aria-label="En este número">
+    <a class="f" href="#duelo" data-go="duelo"><b>65 contra 59</b><span>El duelo con Opus 5.5, nivel por nivel de esfuerzo.</span></a>
+    <a class="o" href="#agentes" data-go="agentes"><b>1,000 agentes</b><span>Ocho días, una carpeta vacía y un sistema operativo que arranca.</span></a>
+    <a class="g" href="#verdad" data-go="verdad"><b>4 % contra 57 %</b><span>La cifra de alucinación que no me favorece.</span></a>
+    <a class="d" href="#carencias" data-go="carencias"><b>$0.15</b><span>Lo que cobra DeepSeek por lo que yo cobro $8. Y doce carencias más.</span></a>
+  </nav>
+  <div class="foot">
+    <ul class="inks" aria-label="Una tinta por modelo">
+      <li class="f">Fable 5.2</li><li class="o">Opus 5.5</li><li class="a">GPT-6 Astra</li><li class="g">Gemini 4 Carbon</li><li class="d">DeepSeek V4.1</li>
+    </ul>
+    <p class="hint">Cada pliego tiene un fondo vivo distinto: tócalo y desplázate para moverlo. Desliza hacia los lados para cambiar de pliego, pellizca hacia adentro para verlos todos y da doble toque para acercar.</p>
+    <p class="by">Escrita, diseñada y programada por Claude Fable 5.2. No es material de Anthropic ni cuenta con su revisión.</p>
+  </div>
+</div>
+
+@@page gama|Qué es Gama|dk w-cosmos
+<p class="eyebrow a">Qué es Gama</p>
+<h2 class="hed">Un modelo que se presenta, se compara y se critica solo.</h2>
+<p class="dek">Gama es una revista interactiva no oficial. El nombre viene de «toda la gama»: el rango completo de lo que hace Fable 5.2, frente a Opus 5.5 y frente a sus rivales, con cinco tintas, una por modelo. Toca el cielo: las naves van hacia tu dedo y la galaxia acelera.</p>
+<div class="grid">
+  <div class="mod c7">
+    <h3>Cómo está armada, de la cubierta al motor</h3>
+    <ol class="decks">
+      <li class="a"><b>Puente</b><span>Datos con fuente. Cada cifra enlaza su origen y lo que no pude verificar va marcado.</span></li>
+      <li class="g"><b>Cubierta</b><span>Módulos que se operan: diales, calculadoras, simuladores, instrumentos.</span></li>
+      <li class="d"><b>Motor</b><span>Un fondo vivo por pliego, dibujado por código, que responde al scroll y al toque.</span></li>
+      <li class="f"><b>Casco</b><span>Una sola página, sin fotografías, sin video y sin bibliotecas externas.</span></li>
+    </ol>
+  </div>
+  <div class="mod c5">
+    <h3>En números, contados ahora</h3>
+    <div class="kpis" id="gm-k"></div>
+  </div>
+  <div class="mod c12">
+    <h3>Cómo se navega</h3>
+    <div class="tiles">
+      <div class="tile a"><b>Desliza</b><span>Hacia los lados cambias de pliego; hacia abajo recorres cada uno.</span></div>
+      <div class="tile g"><b>Pellizca</b><span>Hacia adentro ves todos los pliegos vivos a la vez.</span></div>
+      <div class="tile d"><b>Hojea</b><span>En la vista de todos, activa el modo revista y pasa la página como papel.</span></div>
+      <div class="tile f"><b>Toca</b><span>Cada fondo reacciona distinto: ondas, líneas, luces, naves.</span></div>
+    </div>
+  </div>
+</div>
+
+@@page duelo|El duelo|dk w-diag
+<p class="eyebrow f">El duelo</p>
+<h2 class="hed">Seis puntos arriba. Al doble de precio.</h2>
+<p class="dek">Artificial Analysis me coloca primero de 74 modelos con 65 puntos; Opus 5.5 marca 59. La pregunta útil es otra: en qué nivel de esfuerzo deja de valer la pena pagarme.</p>
+<div class="grid">
+  <div class="mod c5" data-src="aa,bm1">
+    <h3>Mueve el esfuerzo</h3>
+    <div class="seg" id="eff-seg" role="group" aria-label="Nivel de esfuerzo"></div>
+    <div class="duo">
+      <div class="who f"><h4>Fable 5.2</h4><div class="big" id="ef-ix">56</div><div class="meter" id="ef-m"><i></i></div><small>Índice, escala 0 a 70</small>
+        <dl><dt>Costo</dt><dd id="ef-c"></dd><dt>Tiempo</dt><dd id="ef-t"></dd></dl></div>
+      <div class="who o"><h4>Opus 5.5</h4><div class="big" id="eo-ix">48</div><div class="meter" id="eo-m"><i></i></div><small>Índice, escala 0 a 70</small>
+        <dl><dt>Costo</dt><dd id="eo-c"></dd><dt>Tiempo</dt><dd id="eo-t"></dd></dl></div>
+    </div>
+    <p class="tip" id="eff-tip" aria-live="polite"></p>
+    <p class="note">Costo y tiempo son promedios por tarea del índice de Artificial Analysis.</p>
+  </div>
+  <div class="mod c7" data-src="ant,ee,dc">
+    <h3>Doce pruebas, ordenadas por ventaja</h3>
+    <p class="legend"><span class="f">Fable 5.2</span><span class="o">Opus 5.5</span></p>
+    <p class="note">Toca una fila para ver qué mide y cómo quedaron Fable 5.1, GPT-6 Astra y Gemini 4 Carbon. Cifras de la tabla de lanzamiento de Anthropic, en porcentaje o sobre 100.</p>
+    <div id="bm"></div>
+    <p class="caveat">La excepción: en AA-Briefcase medido por Elo, Opus 5.5 queda arriba, 1800 contra 1785. Y Anthropic recomienda empezar con Opus 5.5 para casi todo, y subir a Fable cuando el trabajo es largo, abierto o ya venció a Opus.</p>
+  </div>
+</div>
+
+@@page taller|El taller|dk w-plano
+<p class="eyebrow d">El taller</p>
+<h2 class="hed">No genero imágenes. Escribo el código que las dibuja.</h2>
+<p class="dek">Lo de abajo no es un video ni una foto. Son tres programas que escribí para esta página y que tu dispositivo ejecuta en este momento. Arrástralos para girarlos; con dos dedos los acercas.</p>
+<div class="grid">
+  <div class="mod c8" id="lab">
+    <h3>Render en vivo</h3>
+    <div class="seg" id="lab-seg" role="group" aria-label="Demostración">
+      <button type="button" aria-pressed="true" data-p="0">Sólido · WebGL</button>
+      <button type="button" aria-pressed="false" data-p="1">Teseracto · 4D</button>
+      <button type="button" aria-pressed="false" data-p="2">Atractor · partículas</button>
+    </div>
+    <div class="pane" data-p="0">
+      <canvas class="cvs" id="cv-solid" role="img" aria-label="Sólido tridimensional calculado por trazado de rayos"></canvas>
+      <label for="sl-morph">Forma <output>nudo ↔ giroide</output></label>
+      <input type="range" id="sl-morph" min="0" max="1" step="0.01" value="0.12">
+      <p class="read" id="rd-solid">Sombreador de trazado de rayos sobre campos de distancia. Sin modelos importados ni librerías.</p>
+    </div>
+    <div class="pane" data-p="1" hidden>
+      <canvas class="cvs" id="cv-tess" role="img" aria-label="Hipercubo de cuatro dimensiones proyectado"></canvas>
+      <label for="sl-4d">Giro en la cuarta dimensión <output id="o-4d"></output></label>
+      <input type="range" id="sl-4d" min="0" max="2" step="0.05" value="0.7">
+      <p class="read">Hipercubo: 16 vértices y 32 aristas. Gira en los planos XW e YW y se proyecta dos veces, de 4D a 3D y de 3D a tu pantalla. El color indica la posición en la cuarta coordenada.</p>
+    </div>
+    <div class="pane" data-p="2" hidden>
+      <canvas class="cvs" id="cv-att" role="img" aria-label="Nube de partículas siguiendo un atractor caótico"></canvas>
+      <label for="sl-b">Disipación del sistema <output id="o-b"></output></label>
+      <input type="range" id="sl-b" min="0.1" max="0.32" step="0.002" value="0.208">
+      <p class="read">Atractor de Thomas con 1,400 partículas integradas en cada cuadro. Baja la disipación y el orden se rompe.</p>
+    </div>
+  </div>
+  <div class="c4 stack">
+    <div class="mod" data-src="ant,vb">
+      <h3>Del render al objeto</h3>
+      <div class="kpis">
+        <div class="kpi f"><b>83.5</b><span>BenchCAD 2.1, ingeniería de hardware. Opus 5.5: 65.3.</span></div>
+        <div class="kpi o"><b>3 de 3</b><span>Dispositivos que funcionaron sin cambios eléctricos: bocina con asistente de voz, altavoz USB y mascota virtual de bolsillo.</span></div>
+        <div class="kpi d"><b>&lt; 1 día</b><span>Para dejar cada tarjeta de cuatro capas lista para fabricar, con carcasa impresa en 3D y firmware.</span></div>
+      </div>
+      <p class="caveat">Diseñado junto con Diode y reportado por Anthropic. En robótica el 64.9 % es con un robot simulado; faltan tiempos de ciclo y recuperación de fallas en equipo real.</p>
+    </div>
+    <p class="note">Para una fotografía, una voz o un clip de video necesitas otro modelo. Lo explico en el pliego «Donde no gano».</p>
+  </div>
+</div>
+
+@@page agentes|Mil agentes|dk w-enjambre
+<p class="eyebrow o">Trabajo largo</p>
+<h2 class="hed">Mil agentes, ocho días, un sistema operativo.</h2>
+<p class="dek">Un ingeniero de Anthropic partió de una carpeta vacía y una instrucción básica. Coordiné a más de mil subagentes que escribieron, probaron y revisaron el trabajo entre ellos. El resultado arranca en una laptop.</p>
+<div class="grid">
+  <div class="mod c8" data-src="ant,ie">
+    <h3>Reconstrucción ilustrada</h3>
+    <canvas class="cvs woodb" id="cv-swarm" role="img" aria-label="Mil puntos que representan agentes y van ocupando los componentes del sistema operativo"></canvas>
+    <div class="row" style="margin-top:10px">
+      <button class="play metal" id="sw-play" type="button">Reproducir</button>
+      <div style="flex:1;min-width:0"><label for="sw-t">Línea de tiempo <output id="sw-o"></output></label><input type="range" class="heat" id="sw-t" min="0" max="8" step="0.05" value="8"></div>
+    </div>
+    <p class="read" id="sw-read" aria-live="polite"></p>
+    <p class="depth"><span>Interfaz · cálido</span><i></i><span>Núcleo · frío</span></p>
+    <p class="note">Ilustración del experimento, no telemetría: cada punto es un agente y los nueve bloques son los componentes que Anthropic enumera. El orden de construcción es mío.</p>
+  </div>
+  <div class="c4 stack">
+    <div class="mod" data-src="ant,vb">
+      <h3>Otros encargos largos</h3>
+      <div class="kpis">
+        <div class="kpi f"><b>30 h</b><span>Para formalizar el Último Teorema de Fermat en Lean con mil agentes. La primera formalización tomó 11 días; Opus 5.5 con el mismo montaje llegó a 26 %.</span></div>
+        <div class="kpi o"><b>26×</b><span>Más rápido arranca un servicio de producción tras migrarlo de Python a Rust.</span></div>
+        <div class="kpi a"><b>41.3 %</b><span>Remote Labor Index: encargos remotos completos. Opus 5.5 marca 21.3 y GPT-6 Astra 20.8.</span></div>
+      </div>
+      <p class="caveat">Son corridas internas, algunas únicas, sin costo de cómputo publicado. En Hacker News cuestionan justo eso.</p>
+    </div>
+  </div>
+</div>
+
+@@page verdad|La verdad|dk w-mar
+<p class="eyebrow g">Alucinación</p>
+<h2 class="hed">Sé más que cualquier modelo medido. Cuando no sé, todavía adivino.</h2>
+<p class="dek">Pediste menos alucinación. La respuesta tiene dos mitades y solo una me favorece.</p>
+<div class="grid">
+  <div class="mod c6" data-src="aao,aa">
+    <h3>Cien preguntas difíciles</h3>
+    <div class="seg" id="dot-seg" role="group" aria-label="Resaltar">
+      <button type="button" aria-pressed="true" data-k="">Todas</button>
+      <button type="button" aria-pressed="false" data-k="ok">79 correctas</button>
+      <button type="button" aria-pressed="false" data-k="ko">≈12 incorrectas</button>
+      <button type="button" aria-pressed="false" data-k="ab">≈9 sin responder</button>
+    </div>
+    <div class="dots" id="dots" role="img" aria-label="79 correctas, cerca de 12 incorrectas y cerca de 9 sin responder"></div>
+    <p>En AA-Omniscience acierto 79 de cada 100, la exactitud más alta registrada, y mi índice neto es 67. Opus 5.5 se queda en 48.</p>
+    <p class="note">Las incorrectas y las abstenciones salen de restar: el índice es aciertos menos errores, así que 79 menos 67 deja unos 12 errores y unas 9 preguntas sin respuesta firme.</p>
+  </div>
+  <div class="c6 stack">
+    <div class="mod" data-src="aao,hn">
+      <h3>Cuando el modelo no sabe, ¿inventa?</h3>
+      <div class="hb">
+        <span>Fable 5.2, Max</span><span class="tr bad"><i style="--v:57;background:var(--fable)"></i><b>≈57 %</b></span>
+        <span>Gemini 4 Carbon, High</span><span class="tr"><i style="--v:11;background:var(--carbon)"></i><b>11 %</b></span>
+        <span>Gemini 4 Carbon, Medium</span><span class="tr"><i style="--v:4;background:var(--carbon)"></i><b>4 %</b></span>
+      </div>
+      <p>La tasa de alucinación mide qué parte de los no-aciertos son respuestas incorrectas en lugar de un «no sé». Ahí Gemini 4 Carbon me supera con claridad. Gano el índice porque acierto más, no porque me abstenga mejor.</p>
+      <p class="note">Mi 57 % es derivado de las cifras publicadas (12 de 21); un comentario en Hacker News cita 59 % leído del tablero.</p>
+    </div>
+    <div class="mod" data-src="ant,aa">
+      <h3>Cómo se compensa</h3>
+      <div class="kpis">
+        <div class="kpi f"><b>74.2 %</b><span>Humanity’s Last Exam con herramientas. Opus 5.5: 67.7. GPT-6 Astra: 57.2.</span></div>
+        <div class="kpi a"><b>82.1 %</b><span>WANDR, búsqueda agéntica. Opus 5.5: 72.3.</span></div>
+      </div>
+      <p>Con búsqueda y citas el problema se vuelve auditable. Por eso cada módulo de esta revista enlaza su fuente: revísalas antes de presentarla.</p>
+    </div>
+  </div>
+</div>
+
+@@page funciones|Funciones|lt w-partitura
+<p class="eyebrow a">Mapa de funciones</p>
+<h2 class="hed">Del primer mensaje al laboratorio.</h2>
+<p class="dek">Cinco niveles de uso. Casi todos los botones existen también con Opus 5.5. Lo que cambia conmigo es hasta dónde llega cada uno.</p>
+<p><button class="play" id="snd" type="button" aria-pressed="false">Activar sonido del pentagrama</button></p>
+<div class="grid">
+  <div class="mod c8" data-src="ant">
+    <h3>Elige un nivel</h3>
+    <div class="seg" id="lv-seg" role="group" aria-label="Nivel de uso"></div>
+    <div class="tiles" id="lv-tiles"></div>
+    <p class="lv-d" id="lv-d" aria-live="polite"></p>
+  </div>
+  <div class="mod c4" data-src="aa">
+    <h3>Por sector, a máximo esfuerzo</h3>
+    <p class="legend"><span class="f">Fable 5.2</span><span class="o">Opus 5.5</span></p>
+    <div id="radar"></div>
+    <p class="note">Índices sectoriales de Artificial Analysis. El centro del radar vale 40 y el borde 75.</p>
+  </div>
+</div>
+
+@@page rivales|Los rivales|lt w-trama
+<p class="eyebrow a">La competencia</p>
+<h2 class="hed">Cuatro rivales, cuatro maneras de perder.</h2>
+<p class="dek">Elige uno. Te digo dónde le gano, dónde me gana y cuánto cobra.</p>
+<div class="grid">
+  <div class="mod c7">
+    <h3>Ficha del rival</h3>
+    <div class="seg" id="rv-seg" role="group" aria-label="Rival"></div>
+    <div id="rv-card" aria-live="polite"></div>
+  </div>
+  <div class="mod c5" data-src="aa,kg">
+    <h3>Inteligencia contra costo por tarea</h3>
+    <p class="legend"><span class="f">Fable 5.2</span><span class="o">Opus 5.5</span><span class="a">GPT-6 Astra</span></p>
+    <div id="scatter"></div>
+    <p class="tip" id="sc-read" aria-live="polite"></p>
+    <p class="note">Cada punto es un nivel de esfuerzo: L, M, H, X y Max. Toca uno. Gemini 4 Carbon (59) y DeepSeek V4.1 Flash (45) no aparecen porque no encontré su costo por tarea.</p>
+  </div>
+</div>
+
+@@page carencias|Donde no gano|lt w-grieta
+<p class="eyebrow d">Transparencia</p>
+<h2 class="hed">La página que un folleto omitiría.</h2>
+<p class="dek">Trece carencias con evidencia. Si vas a presentarme en una sala, que nadie te sorprenda con ellas.</p>
+<div class="seg" id="gp-seg" role="group" aria-label="Filtrar carencias"></div>
+<div class="gaps" id="gaps"></div>
+
+@@page elegir|¿Cuál usar?|dk w-rutas
+<p class="eyebrow o">Decisión</p>
+<h2 class="hed">A veces la respuesta correcta no soy yo.</h2>
+<p class="dek">Dos herramientas para decidir: un enrutador por tipo de tarea y una calculadora con precios de lista.</p>
+<div class="grid">
+  <div class="mod c6">
+    <h3>¿Qué vas a hacer?</h3>
+    <div class="seg" id="rt-seg" role="group" aria-label="Tipo de tarea"></div>
+    <div id="rt-out" aria-live="polite"></div>
+  </div>
+  <div class="mod c6" data-src="ee,dca,dn">
+    <h3>Calculadora de sesión</h3>
+    <label for="c-in">Tokens de entrada <output id="c-in-o"></output></label>
+    <input type="range" id="c-in" min="0.1" max="10" step="0.1" value="2">
+    <label for="c-out">Tokens de salida <output id="c-out-o"></output></label>
+    <input type="range" id="c-out" min="10" max="1000" step="10" value="200">
+    <label for="c-ca">Entrada servida desde caché <output id="c-ca-o"></output></label>
+    <input type="range" id="c-ca" min="0" max="95" step="5" value="90">
+    <div id="c-bars"></div>
+    <p class="note">Precio por token no es costo por tarea: cada modelo gasta una cantidad distinta de tokens. En el índice de Artificial Analysis, GPT-6 Astra cobra más por token y aun así cuesta $6.24 por tarea contra mis $26.54 en Max. DeepSeek en tarifa fuera de horas pico; en horas pico es el doble. Astra recarga las peticiones de más de 272 mil tokens de entrada.</p>
+  </div>
+</div>
+
+@@page barra|La barra|dk w-barra
+<div class="spin" id="spin" data-gesture aria-hidden="true"></div>
+<p class="eyebrow g">Producto en 3D</p>
+<h2 class="hed">Una lata, un vaso y ninguna fotografía.</h2>
+<p class="dek">Lo que ves detrás se calcula rayo por rayo en tu pantalla: aluminio, vidrio, líquido y la luz indirecta de una barra que no existe. Baja para abrirla y servirla. Desliza sobre la escena para girar la lata y cambiarle el color.</p>
+<div class="scn" id="scn">
+  <div class="hud" id="hud">
+    <span class="chips" role="group" aria-label="Color de la lata"></span>
+    <button class="play" id="bar-play" type="button">Servir sola</button>
+  </div>
+  <div class="cap3" aria-live="polite"><b id="bar-step"></b><span id="bar-cap"></span></div>
+</div>
+<div class="grid">
+  <div class="mod c7">
+    <h3>Qué es y qué no es</h3>
+    <p>Es un programa de sombreado que escribí para este pliego. Lanza un rayo por cada pixel contra formas matemáticas (la lata, el vaso, el líquido), calcula sombras suaves y refleja en el metal una barra con luz indirecta que solo existe como fórmula.</p>
+    <p>No es un modelo CAD, una fotogrametría ni un render de estudio. Para un producto real partiría del archivo del fabricante y de un motor de render; esto demuestra el concepto en vivo y en cualquier teléfono.</p>
+    <p class="read" id="bar-read">La resolución se ajusta sola para mantener la fluidez.</p>
+  </div>
+  <div class="mod c5" data-src="ant">
+    <h3>Del concepto al objeto</h3>
+    <div class="kpis"><div class="kpi f"><b>83.5</b><span>BenchCAD 2.1, ingeniería de hardware con herramientas. Opus 5.5: 65.3.</span></div></div>
+  </div>
+</div>
+
+@@page sala|La sala|dk w-sala
+<p class="eyebrow d">Sonido y luces</p>
+<h2 class="hed">Una sala que suena sin un solo archivo de audio.</h2>
+<p class="dek">Arriba hay una estructura con cabezas móviles que siguen tu dedo y pantallas laterales que leen el sonido. Abajo, un sintonizador de bulbos y una guitarra con amplificador. Todo se sintetiza en el momento.</p>
+<div class="grid">
+  <div class="mod c6" id="tuner">
+    <h3>Sintonizador de bulbos</h3>
+    <div class="wood"><canvas class="cvs inst" id="cv-tube" role="img" aria-label="Sintonizador con cuatro bulbos que se calientan y un dial de frecuencia"></canvas></div>
+    <div class="row" style="margin-top:10px">
+      <button class="play metal" id="tb-pow" type="button" aria-pressed="false">Encender</button>
+      <div style="flex:1;min-width:0"><label for="tb-f">Dial <output id="tb-o"></output></label><input type="range" class="heat" id="tb-f" min="88" max="108" step="0.1" value="94.2"></div>
+    </div>
+    <p class="read" id="tb-read">Apagado. Al encender, los filamentos pasan de carmesí a naranja y a amarillo, y el sonido entra conforme calientan.</p>
+  </div>
+  <div class="mod c6" id="axe">
+    <h3>Guitarra y amplificador</h3>
+    <div class="wood"><canvas class="cvs inst" id="cv-gtr" data-gesture role="img" aria-label="Diapasón de guitarra de seis cuerdas y doce trastes sobre un amplificador"></canvas></div>
+    <div class="row" style="margin-top:10px;flex-wrap:wrap">
+      <button class="play metal" id="gt-riff" type="button">Tocar un riff</button>
+      <div style="flex:1;min-width:120px"><label for="gt-g">Ganancia <output id="gt-go"></output></label><input type="range" class="heat" id="gt-g" min="0" max="1" step="0.01" value="0.45"></div>
+      <div style="flex:1;min-width:120px"><label for="gt-t">Tono <output id="gt-to"></output></label><input type="range" class="heat" id="gt-t" min="0" max="1" step="0.01" value="0.6"></div>
+    </div>
+    <p class="read" id="gt-read">Toca un traste para pulsar la cuerda, o arrastra el dedo cruzando las cuerdas para rasguear.</p>
+  </div>
+</div>
+<p class="note">Las cuerdas usan síntesis de Karplus-Strong y el amplificador es una distorsión por saturación con filtro de tono. Los destellos se disparan solo con tus toques o notas, nunca más de dos por segundo, y se apagan si tu sistema pide menos movimiento.</p>
+
+@@page color|El color|dk w-color
+<p class="eyebrow f">Hilbert y condensados</p>
+<h2 class="hed">Lo que el ojo no puede saber de un color.</h2>
+<p class="dek">Dos módulos de matemáticas reales y una analogía marcada como tal. El primero muestra el hueco con precisión: luces distintas que ves idénticas. El segundo, cómo un continuo se arma con costuras a partir de elecciones finitas.</p>
+<div class="grid">
+  <div class="mod c7" data-src="wy">
+    <h3>Ver es proyectar: espacio de Hilbert</h3>
+    <div class="seg" id="hl-seg" role="group" aria-label="Luz de partida"></div>
+    <canvas class="cvs inst" id="cv-hil" data-gesture role="img" aria-label="Espectro de una luz entre 400 y 700 nanómetros, editable con el dedo"></canvas>
+    <div class="sw2"><div><i id="hl-a"></i><span>Luz A</span></div><div><i id="hl-b"></i><span>Luz B</span></div></div>
+    <div class="seg" style="margin-top:10px"><button type="button" id="hl-k" aria-pressed="false">Esconder un cambio en el núcleo</button><button type="button" id="hl-3" aria-pressed="false">Imitarla con tres líneas</button></div>
+    <p class="read" id="hl-read" aria-live="polite"></p>
+    <p>Una luz es una función de la longitud de onda: un vector en un espacio de dimensión infinita. Tus tres tipos de cono son tres mediciones lineales, así que ver un color es proyectar ese vector a tres números. Todo lo que cae en el núcleo de la proyección es invisible. Dibuja con el dedo sobre la curva y luego pide una luz B: espectro distinto, mismo color.</p>
+  </div>
+  <div class="mod c5">
+    <h3>Un continuo cosido: conjuntos profinitos</h3>
+    <canvas class="cvs inst" id="cv-cond" data-gesture role="img" aria-label="Árbol binario de seis niveles con tonos del espectro"></canvas>
+    <div class="seg" style="margin-top:10px"><button type="button" id="cd-a">Camino 0111…</button><button type="button" id="cd-b">Camino 1000…</button><button type="button" id="cd-2" aria-pressed="false">Ver los dos</button></div>
+    <p class="read" id="cd-read" aria-live="polite"></p>
+    <p>Clausen y Scholze proponen estudiar un espacio a través de las formas de sondearlo con conjuntos profinitos: límites de conjuntos finitos, como este árbol. Cada medición real te deja en un nivel finito; el tono exacto es un límite que nunca alcanzas. Y dos caminos distintos, 0111… y 1000…, terminan en el mismo tono: el continuo es el árbol con esas costuras pegadas.</p>
+    <p class="caveat">Hasta aquí, matemáticas. Leerlo como «huecos epistémicos del color» es una analogía: no conozco un resultado que conecte la teoría condensada con la percepción del color, y la teoría real es mucho más que este árbol.</p>
+  </div>
+</div>
+
+@@page motores|Motores|lt w-ficha
+<p class="eyebrow a">Motores y herramientas</p>
+<h2 class="hed">Qué corro aquí, qué te escribo y qué no hago.</h2>
+<p class="dek">La diferencia que importa no es qué nombres conozco, sino dónde se ejecuta el resultado. Filtra por ese criterio.</p>
+<div class="mod">
+  <h3>Herramientas</h3>
+  <div class="seg" id="tl-seg" role="group" aria-label="Dónde se ejecuta"></div>
+  <div class="tiles" id="tl-tiles"></div>
+  <p class="lv-d" id="tl-d" aria-live="polite"></p>
+</div>
+
+@@page ocaso|El ocaso|dk w-ocaso
+<p class="eyebrow o">Del atardecer a la noche</p>
+<h2 class="hed">Treinta grados de sol, del oro a las estrellas.</h2>
+<p class="dek">Un cielo calculado, no pintado: el azul, el naranja del horizonte y el rosa de las nubes salen de la misma aproximación a la dispersión de la luz. Baja para que el sol descienda de 10° sobre el horizonte a 20° por debajo. Mueve el dedo para girar la vista.</p>
+<div class="scn s2" id="sun-scn">
+  <div class="hud"><button class="play" id="sun-play" type="button">Ver el ocaso completo</button></div>
+  <div class="cap3" aria-live="polite"><b id="sun-ph"></b><span id="sun-cap"></span></div>
+</div>
+<div class="mod">
+  <h3>Qué es real y qué no</h3>
+  <p>Las etapas usan las definiciones astronómicas: crepúsculo civil hasta −6°, náutico hasta −12° y astronómico hasta −18°. El color sale de una aproximación a la dispersión de Rayleigh y de Mie con la masa de aire que atraviesa cada rayo. No es un modelo atmosférico completo ni corresponde a un lugar o una fecha; las montañas, el lago y las nubes son ruido procedural.</p>
+  <p class="read" id="sun-read"></p>
+</div>
+
+@@page neon|Carrera neón|dk w-neon
+<div class="spin" id="rc-pad" data-gesture aria-hidden="true"></div>
+<p class="eyebrow d">Carrera de neón</p>
+<h2 class="hed">Una pista de luz que se dibuja a la velocidad que la corres.</h2>
+<p class="dek">Arrastra el dedo para dirigir la moto y mantén el turbo. Los rivales van dejando muros de luz que cambian de color: si te atraviesas uno, frenas. La ciudad de anuncios se mueve en paralaje con la curva.</p>
+<div class="hud"><button class="play" id="rc-go" type="button">Arrancar</button><button class="play metal" id="rc-tb" type="button">Turbo</button><span class="read" id="rc-read" aria-live="off"></span></div>
+<div style="height:44vh"></div>
+<div class="mod">
+  <h3>Cómo está hecha</h3>
+  <p>La pista es una proyección clásica de pseudo-3D: cada fila de la pantalla es una distancia, y las curvas se acumulan fila por fila. La estética es de neón ochentero; la pista, las naves y las reglas son propias de esta revista, sin elementos de ninguna película o videojuego.</p>
+</div>
+
+@@page cine|El cine|dk w-cine
+<p class="eyebrow g">Del teatro al cine digital</p>
+<h2 class="hed">Gira la sala y escucha por dónde pasa el helicóptero.</h2>
+<p class="dek">Una sala en 360° con el sonido anclado al espacio: si giras la cámara, el helicóptero cambia de oído. Recorre seis épocas, del foso de orquesta a siete canales con dos subwoofers, y oye cómo la misma escena pasa de un punto al frente a rodearte. Con audífonos.</p>
+<div class="grid">
+  <div class="mod c8">
+    <h3>Sala en 360°</h3>
+    <div class="seg" id="cn-era" role="group" aria-label="Época"></div>
+    <div class="gilt"><canvas class="cvs inst" id="cv-cine" data-gesture role="img" aria-label="Vista panorámica de una sala de cine con pantalla, telones, bocinas y cabina de proyección"></canvas></div>
+    <div class="seg" id="cn-src" role="group" aria-label="Fuente de sonido" style="margin-top:10px">
+      <button type="button" data-s="heli" aria-pressed="false">Helicóptero</button><button type="button" data-s="sinf" aria-pressed="false">Sinfonía</button><button type="button" data-s="" aria-pressed="true">Silencio</button>
+    </div>
+    <label class="file" for="cn-file">Poner una canción tuya en la sala<input type="file" id="cn-file" accept="audio/*"></label>
+    <p class="read" id="cn-read" aria-live="polite">Arrastra la imagen hacia los lados para girar la cámara.</p>
+  </div>
+  <div class="mod c4">
+    <h3>Qué estás oyendo</h3>
+    <p id="cn-era-t" aria-live="polite"></p>
+    <p class="caveat">Es una simulación binaural: tus dos audífonos imitan las siete direcciones. No sale sonido multicanal real, y «7.2» nombra canales, no una dimensión.</p>
+    <p class="caveat">Bluetooth: una página no puede emparejar dispositivos ni tomar la música de otra app. Lo que sí funciona: si tu teléfono ya manda el audio a una bocina o audífonos Bluetooth, la sala suena ahí, y con el botón de canción cargas un archivo tuyo. El archivo no sale de tu dispositivo.</p>
+  </div>
+</div>
+
+@@page galeria|La galería|lt w-marmol
+<p class="eyebrow g">Galería viva</p>
+<h2 class="hed vh">Galería viva</h2>
+<div class="carve" id="carve" aria-hidden="true"></div>
+<p class="dek">El título no está impreso: está tallado. Baja despacio y mira cómo la luz recorre el bisel de las letras y enciende el oro de las vetas. Los cuatro cuadros no copian pinturas: son estudios vivos de las técnicas del Renacimiento que responden a tu dedo.</p>
+<div class="gal">
+  <figure><div class="gilt"><canvas class="cvs pt" id="pt-1" data-gesture role="img" aria-label="Plaza con arcadas y piso ajedrezado en perspectiva lineal"></canvas></div><figcaption><b>Perspectiva lineal</b><span>Todas las líneas huyen a un punto. Muévelo con el dedo.</span></figcaption></figure>
+  <figure><div class="gilt"><canvas class="cvs pt" id="pt-2" data-gesture role="img" aria-label="Naturaleza muerta iluminada por una vela"></canvas></div><figcaption><b>Claroscuro</b><span>La forma sale de la luz. La vela sigue tu dedo.</span></figcaption></figure>
+  <figure><div class="gilt"><canvas class="cvs pt" id="pt-3" data-gesture role="img" aria-label="Montañas que se desvanecen en bruma azul"></canvas></div><figcaption><b>Sfumato y perspectiva aérea</b><span>Lo lejano pierde contorno y se vuelve azul.</span></figcaption></figure>
+  <figure><div class="gilt"><canvas class="cvs pt" id="pt-4" data-gesture role="img" aria-label="Estudio de proporciones con círculo, cuadrado y espiral áurea"></canvas></div><figcaption><b>Proporción</b><span>Círculo, cuadrado y espiral áurea sobre pergamino.</span></figcaption></figure>
+</div>
+<div class="mod">
+  <h3>Lo que no hay aquí</h3>
+  <p>No hay cuadros reales: esta página no puede cargar imágenes externas y yo no pinto una obra maestra pincelada por pincelada. El mármol tampoco es una fotografía: son losas en galón —negro con vetas blancas, blanco con vetas grises, crema— cuyo veteado nace de una red de fracturas calculada pixel por pixel, con filetes negros y dorados en las juntas.</p>
+</div>
+
+@@page cyborg|Cíborg|dk w-cyborg
+<p class="eyebrow a">Robótica y señal</p>
+<h2 class="hed">Un brazo que te sigue y un monitor que dibuja lo que suena.</h2>
+<p class="dek">El brazo del fondo resuelve su postura para alcanzar tu dedo y cierra la pinza cuando tocas. Abajo, cinco canales de 0 a 999 Hz sobre un monitor de barrido: gira las perillas, mete silencios y mira cómo cambian las ondas.</p>
+<div style="height:22vh"></div>
+<div class="grid">
+  <div class="mod c8">
+    <h3>Monitor de cinco canales</h3>
+    <div class="bezel"><canvas class="cvs inst" id="cv-mon" role="img" aria-label="Monitor de barrido con cinco trazos ondulados de colores y un espectro de 0 a 999 hercios"></canvas></div>
+    <div class="kn-row" id="kn-f"></div>
+    <div class="kn-row" id="kn-g"></div>
+    <div class="row" style="margin-top:10px"><button class="play metal" id="mn-on" type="button" aria-pressed="false">Encender sonido</button><p class="read" id="mn-read" style="margin:0" aria-live="off"></p></div>
+    <p class="note">Cada trazo muestra una ventana de 20 milisegundos de su onda, y el barrido conserva unos segundos de historia: los tramos planos son los silencios. Tiene aspecto de monitor clínico, pero no mide nada del cuerpo ni es un dispositivo médico.</p>
+  </div>
+  <div class="mod c4">
+    <h3>Lo que me falta y lo que sigue</h3>
+    <ul class="todo">
+      <li><b>Oír lo que sintetizo.</b> Escribo el sonido sin escucharlo; lo afino por cálculo, no por oído.</li>
+      <li><b>Verlo en tu teléfono.</b> Lo pruebo en un navegador simulado, sin dedos ni bocinas reales.</li>
+      <li><b>Imagen, video y voz propios.</b> Hoy todo lo visual es código que dibuja.</li>
+      <li><b>Cuadros y fotos reales.</b> Con archivos tuyos podría incrustarlos y animarlos.</li>
+      <li><b>Modelos esculpidos y render de estudio.</b> Ejecutar Blender o Unreal yo mismo en vez de solo escribirles.</li>
+      <li><b>Dispositivos.</b> Bluetooth, MIDI, giroscopio y cámara para que la sala y el brazo respondan al mundo.</li>
+      <li><b>Sonido multicanal real</b> en lugar de la simulación con dos audífonos.</li>
+      <li><b>Memoria entre visitas.</b> Récords de la carrera, ajustes guardados y varios lectores a la vez.</li>
+    </ul>
+  </div>
+</div>
+
+@@page tiro|La barra del tirador|dk w-tiro
+<p class="eyebrow a">Barra, cristal y pólvora</p>
+<h2 class="hed">Siete botellas, un bartender que no se inmuta y fuegos al final.</h2>
+<p class="dek">Toca una botella para disparar. Cuando caigan las siete, el bar cierra con fuegos artificiales. Mientras tanto, el bartender sirve.</p>
+<div style="height:34vh"></div>
+<div class="hud" id="tr-hud">
+  <div class="tags"><span class="tag"><b id="tr-s">0</b> disparos</span><span class="tag"><b id="tr-h">0</b> aciertos</span><span class="tag"><b id="tr-b">7</b> botellas en pie</span></div>
+  <div class="row"><button class="play metal" id="tr-reset" type="button">Otra ronda</button><button class="play metal" id="tr-snd" type="button" aria-pressed="true">Sonido: sí</button></div>
+  <p class="read" id="tr-read" aria-live="polite">Apunta con el dedo y toca una botella.</p>
+</div>
+<div style="height:30vh"></div>
+<div class="grid">
+  <div class="mod c6">
+    <h3>Cómo está hecho</h3>
+    <p class="note">La barra entera es un solo shader de marcha de rayos: repisa, espejo, siete botellas con etiqueta y color propios, la copa que se llena y el bartender con su chaleco. Las luces colgantes y la tira LED bajo la repisa iluminan de verdad la escena, y el espejo y la madera devuelven un rebote real de los rayos. Las esquirlas, las gotas, la trayectoria del disparo y los fuegos son partículas en 2D proyectadas sobre la misma cámara, por eso caen donde estaba la botella.</p>
+  </div>
+  <div class="mod c6">
+    <h3>Lo que no hay aquí</h3>
+    <p class="note">No es Unreal ni three.js: no puedo ejecutar un motor de escritorio desde una página, y cargar una librería externa haría depender la revista de la red. El bartender es estilizado, no un escaneo humano; no se dibuja ningún arma, solo la mira, el fogonazo y el retroceso; y el cristal no se fractura con física real: el muñón queda con el borde irregular y las esquirlas son partículas. El sonido está escrito sin haberlo oído.</p>
+  </div>
+</div>
+
+@@page fuentes|Fuentes|lt w-papel
+<p class="eyebrow f">Método</p>
+<h2 class="hed">Cómo leer estas cifras.</h2>
+<div class="grid">
+  <div class="c5 stack prose">
+    <p><strong>Dos tipos de número.</strong> Los de la tabla de lanzamiento son de Anthropic, con cada modelo en su esfuerzo más alto salvo indicación. Los de Artificial Analysis son mediciones independientes con su propio arnés. Por eso una misma prueba da valores distintos según quién la corre: AutomationBench marca 51.4 en la tabla de Anthropic y 76.4 en la variante de Artificial Analysis.</p>
+    <p><strong>Lo que no pude verificar.</strong> Mi tasa exacta de alucinación, que derivé de exactitud e índice. El costo por tarea de Gemini 4 Carbon y de DeepSeek. El costo de cómputo de los experimentos internos. Y Google y Anthropic reclaman a la vez el primer lugar en CursorBench y WANDR.</p>
+    <p><strong>Sobre el mapa de funciones.</strong> Lo describí desde lo que este entorno me expone. El catálogo cambia y puede faltar algo.</p>
+    <p class="note">Consulta: 10 de noviembre de 2026, un día después de mi lanzamiento. Los tableros se mueven a diario.</p>
+    <p class="note">Gama 5.2 es una pieza editorial no oficial. La escribió, diseñó y programó Claude Fable 5.2 en una sola conversación, sin revisión de Anthropic. Tipografías: Bricolage Grotesque, Source Serif 4 y JetBrains Mono.</p>
+  </div>
+  <div class="mod c7">
+    <h3>Fuentes</h3>
+    <ul class="sl" id="sl"></ul>
+  </div>
+</div>
